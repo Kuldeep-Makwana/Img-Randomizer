@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vibrant Image Border</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Batch Frame Studio</h1>
+            <p>Generate 100 unique frames in one click</p>
+        </header>
+
+        <main>
+            <div class="upload-section" id="drop-zone">
+                <input type="file" id="image-input" accept="image/*" hidden>
+                <div class="upload-placeholder" id="upload-placeholder">
+                    <svg viewBox="0 0 24 24" width="48" height="48" stroke="currentColor" fill="none" stroke-width="2">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M17 8l-5-5-5 5M12 3v12" />
+                    </svg>
+                    <span>Click or Drag to Upload Image</span>
+                </div>
+            </div>
+
+            <section id="results-section" class="results-section hidden">
+                <div class="results-header">
+                    <h2>Gallery of Variations</h2>
+                    <p>100 unique frames generated instantly</p>
+                    <button id="download-zip-btn" class="primary-btn zip-btn">
+                        <span>Download All (ZIP)</span>
+                    </button>
+                    <button id="reset-btn" class="secondary-btn">New Image</button>
+                </div>
+                <div id="results-grid" class="results-grid"></div>
+            </section>
+        </main>
+    </div>
+    <script src="./main.js"></script>
+</body>
+
+</html>
